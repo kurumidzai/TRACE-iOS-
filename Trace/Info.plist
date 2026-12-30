@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key><string>TRACE</string>
+    <key>CFBundleIdentifier</key><string>com.example.trace</string>
+    <key>NSLocationWhenInUseUsageDescription</key><string>TRACE utilise ta position uniquement lorsque tu appuies sur « Poser un repère ici ».</string>
+    <key>UILaunchScreen</key><dict/>
+    <key>UIApplicationSupportsIndirectInputEvents</key><true/>
+</dict>
+</plist>
